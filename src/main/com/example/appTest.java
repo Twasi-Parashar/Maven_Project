@@ -5,8 +5,25 @@ import static org.junit.Assert.*;
 
 public class AppTest {
 
+    App calculator = new App();
+
     @Test
-    public void testApp() {
-        assertTrue(true);
+    public void testAddition() {
+        assertEquals(8, calculator.add(5, 3));
+    }
+
+    @Test
+    public void testSubtraction() {
+        assertEquals(2, calculator.subtract(5, 3));
+    }
+
+    @Test
+    public void testMultiplication() {
+        assertEquals(15, calculator.multiply(5, 3));
+    }
+
+    @Test
+    public void testDivision() {
+        assertEquals(2, calculator.divide(6, 3));
     }
 }
